@@ -209,8 +209,18 @@ final class PluginTest extends TestCase {
 				$this->assertMatchesRegularExpression('/^[A-Za-z0-9 ]+$/D',$registered['label']);
 				$content=$registered['content'];
 				$source=file_get_contents($definition['icons_directory'].'/'.$icon['file']);
-				$this->assertSame(str_replace('viewBox=', 'viewbox=', $source),$content,$slug.'/'.$icon['name']);
+				$this->assertSame( $this->canonical_svg( $source ), $this->canonical_svg( $content ), $slug . '/' . $icon['name'] );
 			}
 		}
+	}
+
+	private function canonical_svg( string $svg ): string {
+		// WordPress のサニタイズ後の viewbox 表記を SVG 本来の属性名にそろえる。
+		$document = new DOMDocument();
+		$document->preserveWhiteSpace = false;
+		$this->assertTrue( $document->loadXML( str_replace( ' viewbox=', ' viewBox=', $svg ), LIBXML_NONET ) );
+		$canonical = $document->C14N( false, true );
+		$this->assertIsString( $canonical );
+		return $canonical;
 	}
 }
