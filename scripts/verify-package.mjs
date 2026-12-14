@@ -27,9 +27,9 @@ try {
   wp('wp eval-file wp-content/od-verification/package-verification.php initial 7.1.3');
   wp('wp plugin install /var/www/html/wp-content/package-fixtures/od-icon-collection.zip --force --activate');
   wp('wp eval-file wp-content/od-verification/package-verification.php overwritten');
-  wp('wp core update --version=7.1.4');
+  wp('wp core update https://wordpress.org/wordpress-7.2.zip');
   wp('wp core update-db');
-  wp('wp eval-file wp-content/od-verification/package-verification.php after-core-update 7.1.4');
+  wp('wp eval-file wp-content/od-verification/package-verification.php after-core-update 7.2');
   wp('wp plugin uninstall od-icon-collection --deactivate');
   wp('wp eval-file wp-content/od-verification/package-verification.php uninstalled');
   wp('wp plugin install /var/www/html/wp-content/package-fixtures/od-icon-collection.zip --activate');

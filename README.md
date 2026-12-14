@@ -44,7 +44,7 @@ composer install
 npm run env:start
 ```
 
-wp-envはWordPress 7.1.4 / PHP 7.4を指定しています。`http://localhost:8888`から空きポートを自動選択します。出力に表示されたURLを使用してください。開発用ログインは`admin` / `password`です。個別設定はGit管理外の`.wp-env.override.json`に記載します。
+wp-envはWordPress 7.2 / PHP 7.4を指定しています。`http://localhost:8888`から空きポートを自動選択します。出力に表示されたURLを使用してください。開発用ログインは`admin` / `password`です。個別設定はGit管理外の`.wp-env.override.json`に記載します。
 
 ```sh
 npm run env:status
@@ -114,7 +114,7 @@ npm run package
 npm run test:package
 ```
 
-PHPUnitは実際のWordPress APIで登録、重複、外部定義、無効化、不正パス、メタデータ、設定権限、REST検索、保存描画、全件サニタイズを検証します。PythonテストはSVGの危険入力とパス変換を検証します。`test:package`は専用のWordPress 7.1.3 / PHP 8.3環境へZIPを通常インストールし、上書き更新、WordPress 7.1.4への更新、アンインストールと再インストールを検証します。既存の開発環境とは分離して起動し、終了時に専用環境を停止します。
+PHPUnitは実際のWordPress APIで登録、重複、外部定義、無効化、不正パス、メタデータ、設定権限、REST検索、保存描画、全件サニタイズを検証します。PythonテストはSVGの危険入力とパス変換を検証します。`test:package`は専用のWordPress 7.1.3 / PHP 8.3環境へZIPを通常インストールし、上書き更新、WordPress 7.2への更新、アンインストールと再インストールを検証します。既存の開発環境とは分離して起動し、終了時に専用環境を停止します。
 
 v1.0.0の3コレクションの検証記録に加え、Lucideの追加検証は[Lucide統合記録](docs/LUCIDE-INTEGRATION.md)に記録しています。実施内容と結果、画面証跡、未検証範囲は[開発・検証記録](docs/DEVELOPMENT-REPORT.md)を参照してください。
 

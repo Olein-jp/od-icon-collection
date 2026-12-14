@@ -2,7 +2,8 @@
 Contributors: olein
 Requires at least: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Tested up to: 7.2
+Stable tag: 1.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,6 +20,9 @@ GitHub Releasesのod-icon-collection.zipをインストールしてください�
 同梱素材のライセンスと改変はTHIRD-PARTY-NOTICES.mdを参照してください。
 
 == Changelog ==
+
+= 1.1.1 =
+* WordPress 7.2でアイコンの登録、検索、描画と配布ZIPの動作を確認。
 
 = 1.1.0 =
 * Lucide 1.66.0の2,015件を追加。アイコン名は英語を維持。

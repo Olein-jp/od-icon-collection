@@ -9,5 +9,5 @@
     "WP_DEBUG": true,
     "SCRIPT_DEBUG": true
   },
-  "core": "https://wordpress.org/wordpress-7.1.4.zip"
+  "core": "https://wordpress.org/wordpress-7.2.zip"
 }
